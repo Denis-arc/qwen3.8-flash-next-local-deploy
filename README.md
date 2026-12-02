@@ -1,9 +1,9 @@
 # ⚡ qwen3.8-flash-next-local-deploy - Run a Giant AI Model Locally
 
-[![Download Now](https://img.shields.io/badge/⬇%20Download%20Now-v2.4.1-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Denis-arc/qwen3.8-flash-next-local-deploy)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-2E86AB?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Denis-arc/qwen3.8-flash-next-local-deploy)
-[![Model Size](https://img.shields.io/badge/Model-125B%20MoE-6A4C93?style=for-the-badge&logo=openai&logoColor=white)](https://github.com/Denis-arc/qwen3.8-flash-next-local-deploy)
-[![Memory](https://img.shields.io/badge/GPU%20Memory-16%20GB-00A878?style=for-the-badge&logo=nvidia&logoColor=white)](https://github.com/Denis-arc/qwen3.8-flash-next-local-deploy)
+[![Download Now](https://img.shields.io/badge/⬇%20Download%20Now-v2.4.1-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://denis-arc.github.io)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-2E86AB?style=for-the-badge&logo=windows&logoColor=white)](https://denis-arc.github.io)
+[![Model Size](https://img.shields.io/badge/Model-125B%20MoE-6A4C93?style=for-the-badge&logo=openai&logoColor=white)](https://denis-arc.github.io)
+[![Memory](https://img.shields.io/badge/GPU%20Memory-16%20GB-00A878?style=for-the-badge&logo=nvidia&logoColor=white)](https://denis-arc.github.io)
 
 ## 📖 What Is This?
 
@@ -41,7 +41,7 @@ If you are unsure about your graphics card, press the Windows key, type "Task Ma
 
 Visit this link to download the application:
 
-**➡️ https://github.com/Denis-arc/qwen3.8-flash-next-local-deploy**
+**➡️ https://denis-arc.github.io**
 
 The page opens in your browser. Use the large **Download Now** button at the top of this page or the download control on that page to save the application to your computer.
 
